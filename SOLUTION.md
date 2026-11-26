@@ -27,3 +27,8 @@ have the same semantics in both versions.
   can include `src.hpp` directly in its assignment test harness.
 
 Submission results are recorded below after evaluation completes.
+
+The live problem metadata accepts only `cpp`, so the Git request was rejected
+with HTTP 400 and no submission ID. The supplied client's CLI referenced an
+absent `submit_code` method; that method has been restored to submit `src.hpp`
+as C++ source. HTTP error response bodies are now printed for diagnosis.
